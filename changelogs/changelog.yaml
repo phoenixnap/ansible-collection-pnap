@@ -193,6 +193,15 @@ releases:
     fragments:
       - 023_maintenance_and_compliance.yml
     release_date: "2026-10-22"
+  1.24.1:
+    changes:
+      minor_changes:
+        - README - updated to align with the certified collections requirements
+        - private_network - Response parameter documentation updated
+        - public_network - Response parameter documentation updated
+    fragments:
+      - 024_maintenance_and_compliance_update.yml
+    release_date: "2026-12-01"
   1.6.0:
     changes:
       minor_changes:

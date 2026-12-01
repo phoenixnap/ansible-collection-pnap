@@ -4,6 +4,16 @@ Phoenixnap.Bmc Release Notes
 
 .. contents:: Topics
 
+v1.24.1
+=======
+
+Minor Changes
+-------------
+
+- README - updated to align with the certified collections requirements
+- private_network - Response parameter documentation updated
+- public_network - Response parameter documentation updated
+
 v1.24.0
 =======
 
