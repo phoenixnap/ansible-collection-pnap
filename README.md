@@ -1,24 +1,16 @@
-<h1 align="center">
-  <br>
-  <a href="https://phoenixnap.com/bare-metal-cloud"><img src="https://user-images.githubusercontent.com/78744488/109779287-16da8600-7c06-11eb-81a1-97bf44983d33.png" alt="phoenixnap Bare Metal Cloud" width="300"></a>
-  <br>
-  Bare Metal Cloud Ansible Collection
-  <br>
-</h1>
+# Bare Metal Cloud Ansible Collection
+
+[![phoenixnap Bare Metal Cloud](https://user-images.githubusercontent.com/78744488/109779287-16da8600-7c06-11eb-81a1-97bf44983d33.png)](https://phoenixnap.com/bare-metal-cloud)
 
 ## Description
 
-<p align="center">
-Ansible collection of modules for interacting with the <a href="https://developers.phoenixnap.com/apis">Bare Metal Cloud API</a>. This collection enables you to automate the provisioning, configuration, and management of <a href="https://phoenixnap.com/bare-metal-cloud">Bare Metal Cloud</a> resources, including servers, networks, and other cloud resources.
-</p>
+Ansible collection of modules for interacting with the [Bare Metal Cloud API](https://developers.phoenixnap.com/apis). This collection enables you to automate the provisioning, configuration, and management of [Bare Metal Cloud](https://phoenixnap.com/bare-metal-cloud) resources, including servers, networks, and other cloud resources.
 
-<p align="center">
-  <a href="https://phoenixnap.com/bare-metal-cloud">Bare Metal Cloud</a> •
-  <a href="https://galaxy.ansible.com/phoenixnap/bmc">Ansible Galaxy</a> •
-  <a href="https://developers.phoenixnap.com/">Developers Portal</a> •
-  <a href="http://phoenixnap.com/kb">Knowledge Base</a> •
-  <a href="https://developers.phoenixnap.com/support">Support</a>
-</p>
+[Bare Metal Cloud](https://phoenixnap.com/bare-metal-cloud) •
+[Ansible Galaxy](https://galaxy.ansible.com/phoenixnap/bmc) •
+[Developers Portal](https://developers.phoenixnap.com/) •
+[Knowledge Base](https://phoenixnap.com/kb) •
+[Support](https://developers.phoenixnap.com/support)
 
 ## Requirements
 
@@ -156,17 +148,17 @@ Tests are run with latest `ansible-lint` version and sanity checks running with 
 
 As Red Hat Ansible Certified Content, this collection is entitled to support through the Ansible Automation Platform (AAP) using the **Create issue** button on the top right corner.
 
-If a support case cannot be opened with Red Hat and the collection has been obtained either from Galaxy or GitHub, there may community help available via:
+If a support case cannot be opened with Red Hat and the collection has been obtained either from Galaxy or GitHub, there may be community help available via:
 - GitHub issues for bugs or feature requests: https://github.com/phoenixnap/ansible-collection-pnap/issues
-- the [Ansible Forum](https://forum.ansible.com/) for general inqueries or workflow questions
+- the [Ansible Forum](https://forum.ansible.com/) for general inquiries or workflow questions
 
 ## Release notes
 
-You can follow changes in the <a href="https://github.com/phoenixnap/ansible-collection-pnap/blob/master/CHANGELOG.rst">CHANGELOG</a> file.
+You can follow changes in the [CHANGELOG](https://github.com/phoenixnap/ansible-collection-pnap/blob/master/CHANGELOG.rst) file.
 
 ## License information
 
-GNU General Public License v3.0 or later. See <a href="https://www.gnu.org/licenses/gpl-3.0.txt">COPYING</a> to see the full text.
+GNU General Public License v3.0 or later. See [COPYING](https://www.gnu.org/licenses/gpl-3.0.txt) to see the full text.
 
 ## Bare Metal Cloud community
 
@@ -183,7 +175,7 @@ Become part of the Bare Metal Cloud community to get updates on new features, he
 - [YouTube tutorials](https://www.youtube.com/watch?v=8TLsqgLDMN4&list=PLWcrQnFWd54WwkHM0oPpR1BrAhxlsy1Rc&ab_channel=PhoenixNAPGlobalITServices)
 - [Developers Portal](https://developers.phoenixnap.com)
 - [Knowledge Base](https://phoenixnap.com/kb)
-- [Blog](https:/phoenixnap.com/blog)
+- [Blog](https://phoenixnap.com/blog)
 
 ### Documentation
 
@@ -194,16 +186,11 @@ Become part of the Bare Metal Cloud community to get updates on new features, he
 
 Get in touch with us if you have questions or need help with Bare Metal Cloud.
 
-<p align="left">
-  <a href="https://twitter.com/phoenixNAP">Twitter</a> •
-  <a href="https://www.facebook.com/phoenixnap">Facebook</a> •
-  <a href="https://www.linkedin.com/company/phoenix-nap">LinkedIn</a> •
-  <a href="https://www.instagram.com/phoenixnap">Instagram</a> •
-  <a href="https://www.youtube.com/user/PhoenixNAPdatacenter">YouTube</a> •
-  <a href="https://developers.phoenixnap.com/support">Email</a> 
-</p>
+[Twitter](https://twitter.com/phoenixNAP) •
+[Facebook](https://www.facebook.com/phoenixnap) •
+[LinkedIn](https://www.linkedin.com/company/phoenix-nap) •
+[Instagram](https://www.instagram.com/phoenixnap) •
+[YouTube](https://www.youtube.com/user/PhoenixNAPdatacenter) •
+[Email](https://developers.phoenixnap.com/support)
 
-<p align="center">
-  <br>
-  <a href="https://phoenixnap.com/bare-metal-cloud"><img src="https://user-images.githubusercontent.com/81640346/115243282-0c773b80-a123-11eb-9de7-59e3934a5712.jpg" alt="phoenixnap Bare Metal Cloud"></a>
-</p>
+[![phoenixnap Bare Metal Cloud](https://user-images.githubusercontent.com/81640346/115243282-0c773b80-a123-11eb-9de7-59e3934a5712.jpg)](https://phoenixnap.com/bare-metal-cloud)

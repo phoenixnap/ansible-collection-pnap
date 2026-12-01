@@ -1,7 +1,7 @@
 ---
 namespace: phoenixnap
 name: bmc
-version: 1.24.0
+version: 1.24.1
 readme: README.md
 authors:
   - Pavle Jojkic <pavlej@phoenixnap.com>
@@ -15,3 +15,5 @@ tags:
 license:
   - GPL-3.0-or-later
 repository: https://github.com/phoenixnap/ansible-collection-pnap
+build_ignore:
+  - update_version.py
