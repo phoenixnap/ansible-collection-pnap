@@ -2,6 +2,9 @@
 # (c) 2021, Pavle Jojkic <pavlej@phoenixnap.com> , Goran Jelenic <goranje@phoenixnap.com>
 # GNU General Public License v3.0+ (see COPYING or https://www.gnu.org/licenses/gpl-3.0.txt)
 
+from __future__ import absolute_import, division, print_function
+__metaclass__ = type
+
 ANSIBLE_METADATA = {
     'metadata_version': '1.1',
     'status': ['preview'],
@@ -176,6 +179,20 @@ public_networks:
             description: The number of IPs used in the IP block.
             type: str
             sample: 3
+          reservedIps:
+            description: Reserved IP addresses within this network IP block.
+            returned: always
+            type: list
+            contains:
+              ips:
+                description: A list containing reserved IP addresses or inclusive IP ranges.
+                type: list
+                sample: ["10.111.14.0 - 10.111.14.1", "10.111.14.7"]
+              assignableWithForce:
+                description: Indicates whether the reserved IP addresses can be assigned to a resource
+                             when the assignment request is made with force query parameter set to true.
+                type: bool
+                sample: true
       raEnabled:
         description: Boolean indicating whether Router Advertisement is enabled. Only applicable for Network with IPv6 Blocks.
         type: bool
